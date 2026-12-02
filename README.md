@@ -198,23 +198,7 @@ http://localhost:5173/
 🛒 Add to Cart
       ↓
 ℹ️ Visit About Page and Explore the Carousel
-```
 
----
-
-# 📸 Screenshots
-
-Create a `screenshots` folder, add your images, and keep these names.
-
-| 🏠 Home Page | 🛍️ Products Page |
-|---|---|
-| ![Home](screenshots/home.png) | ![Products](screenshots/products.png) |
-
-| ℹ️ About Page | 🛒 Cart Page |
-|---|---|
-| ![About](screenshots/about.png) | ![Cart](screenshots/cart.png) |
-
----
 
 # 🎯 Project Objectives
 
