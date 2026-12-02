@@ -280,7 +280,7 @@ Contributions are welcome.
 
 ## Gudari Devadasu
 
-**Java Full Stack Student at AchieversIT, Bengaluru**
+**Java Full Stack Student
 
 🎯 **Aspiring Full Stack Developer**
 
